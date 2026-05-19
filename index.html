@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Ohyunbin</title>
+    <link rel="stylesheet" href="style.css">
+    <!----Font awesome cdn  font icon css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+<body>
+     <div class="hero-header">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-b"></i>
+                    <div class="logo-text">Oh Hyunbin</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="navlinks">
+                        <li><a href="#">Home</a></li>
+                        <!-- <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Resume</a></li> -->
+                        <li><a href="./travel.html">My_Travel</a></li>
+                        <li><a href="./industry.html">Industry</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <div class="container">
+                 <div class="hero-pic">
+                    <img src="images/main_photo.jpg" alt="profile pic">
+                 </div>
+                 <div class="hero-text">
+                    <h5>Hi I'm <span class="input">Backend Developer</span></h5>
+                    <h1>Oh Hyunbin</h1>
+                    <p> Hello, thank you for visiting my website. This is where I'll explain who I am, my skills, abilities, and hobbies.
+                    </p>
+
+                    <div class="btn-group">
+                       <a href="#" class="btn active">Download CV</a>
+                       <a href="./contact.html" class="btn">Contact</a>
+                    </div>
+
+                    <div class="social">
+                        <a href="https://www.youtube.com/@hyunvlogbackpacker"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/in/oh-hyunbin-810266323/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/hyuuvlogbackpacker/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+                        <a href="#"><i class="fa-brands fa-pintrest"></i></a>
+                    </div>
+                 </div>
+            </div>
+        </div>
+     </div>
+     <!---typed js for typing text effect-->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.min.js"></script>
+     <script>
+        /** creating button click show hide navbar **/
+        var togglebtn=document.querySelector(".togglebtn");
+        var nav=document.querySelector(".navlinks");
+        var links=document.querySelector(".navlinks li");
+
+        togglebtn.addEventListener("click", function(){
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        })
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","UX Designer","Web Developer"],
+            typedSpeed:70,
+            backSpeed:55,
+            loop:true
+        })
+     </script>
+<!-- ================= EDUCATION SECTION ================= -->
+<section class="education">
+    <div class="wrapper">
+        <h2 class="section-title">My Education</h2>
+
+        <div class="education-container">
+
+            <!-- School 1 -->
+            <div class="edu-card">
+                <div class="edu-logo">
+                    <img src="images/surbang.png" alt="School Logo">
+                </div>
+                <div class="edu-content">
+                    <h3>Sekolah Surya Bangsa</h3>
+                    <p>Primary to Middle School</p>
+                    <span class="edu-year">2018 - 2024</span>
+                    <p>
+                        I only study general subjects,
+                        and also often study hardware such as cable networks,
+                        design and others.
+                    </p>
+                </div>
+            </div>
+
+            <!-- School 2 -->
+            <div class="edu-card">
+                <div class="edu-logo">
+                    <img src="images/idn.png" alt="School Logo">
+                </div>
+                <div class="edu-content">
+                    <h3>IDN Backpacker School Sentul</h3>
+                    <p>Vocational High School</p>
+                    <span class="edu-year">2024 - 2027</span>
+                    <p>
+                        I studied majoring in Software Engineering (RPL). 
+                        Learned about web development, database systems, 
+                        and application programming,
+                        and travel around 20 countries in 1 year.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+<section class="skills">
+    <div class="wrapper">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">HTML & CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">PHP</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Flutter</div>
+            <div class="skill">PhpMyAdmin</div>
+            <div class="skill">React</div>
+            <div class="skill">Dart</div>
+            <div class="skill">Lua</div>
+            <div class="skill">Node.js</div>
+            <div class="skill">Next.js</div>
+        </div>
+    </div>
+</section>
+<!-- ================= HOBBY ================= -->
+<section class="skills">
+    <div class="wrapper">
+        <h2 class="section-title">My Hobby</h2>
+
+        <div class="skills-container">
+            <a href="./travel.html"><div class="skill">Travel</div></a>
+            <div class="skill">Logo Design</div>
+            <div class="skill">Löve2D</div>
+            <div class="skill">Blander</div>
+            <div class="skill">Cooking</div>
+            <div class="skill">Make Fiction Story or Story Film</div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
